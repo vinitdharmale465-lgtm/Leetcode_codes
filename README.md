@@ -26,10 +26,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2104-sum-of-subarray-ranges) |
 | [3028-ant-on-the-boundary](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3028-ant-on-the-boundary) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3028-ant-on-the-boundary](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3028-ant-on-the-boundary) |
+| [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
@@ -69,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0319-bulb-switcher) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
