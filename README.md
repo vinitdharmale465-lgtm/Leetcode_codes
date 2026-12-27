@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0062-unique-paths) |
 | [0319-bulb-switcher](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0319-bulb-switcher) |
+| [0509-fibonacci-number](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0509-fibonacci-number) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0062-unique-paths) |
+| [0509-fibonacci-number](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0509-fibonacci-number) |
 ## Combinatorics
 |  |
 | ------- |
@@ -76,4 +78,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
