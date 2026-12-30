@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
 | [0303-range-sum-query-immutable](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0303-range-sum-query-immutable) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2104-sum-of-subarray-ranges) |
 | [3028-ant-on-the-boundary](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3028-ant-on-the-boundary) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0022-generate-parentheses) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -92,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
