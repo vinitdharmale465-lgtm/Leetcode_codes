@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0062-unique-paths) |
 | [0319-bulb-switcher](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0509-fibonacci-number) |
+| [2235-add-two-integers](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2235-add-two-integers) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
 |  |
