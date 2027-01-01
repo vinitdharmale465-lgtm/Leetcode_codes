@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0046-permutations) |
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
 | [0303-range-sum-query-immutable](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0303-range-sum-query-immutable) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0046-permutations) |
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
 |  |
