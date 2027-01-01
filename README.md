@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0046-permutations) |
+| [0056-merge-intervals](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0056-merge-intervals) |
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
 | [0303-range-sum-query-immutable](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0303-range-sum-query-immutable) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0056-merge-intervals) |
 | [2248-intersection-of-multiple-arrays](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2248-intersection-of-multiple-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
@@ -106,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/2248-intersection-of-multiple-arrays) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
