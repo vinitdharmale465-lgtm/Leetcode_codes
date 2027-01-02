@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0046-permutations) |
 | [0056-merge-intervals](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0056-merge-intervals) |
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0046-permutations) |
 | [0090-subsets-ii](https://github.com/vinitdharmale465-lgtm/Leetcode_codes/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
